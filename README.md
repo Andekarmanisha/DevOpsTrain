@@ -1,2 +1,2 @@
-Hello everyone, myself Andekar Manisha 
+Hello everyone, Myself Andekar Manisha 
 How are you?
